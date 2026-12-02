@@ -10,7 +10,8 @@
     "prepare": "cd .. && husky frontend/.husky"
   },
   "dependencies": {
-    "vue": "^3.5.42"
+    "vue": "^3.5.42",
+    "vue-i18n": "^11.4.24"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
